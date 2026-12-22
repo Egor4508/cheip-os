@@ -1,0 +1,25 @@
+{
+  "name": "Sony Xperia ZL",
+  "codename": "sony-odin",
+  "arch": "armv7",
+  "pmos_device": "sony-odin",
+  "status": "port",
+  "maintainer": "Egor4508",
+  "works": [
+    "display",
+    "touch",
+    "usb",
+    "power-key",
+    "volume-keys"
+  ],
+  "missing": [
+    "gpu",
+    "wifi",
+    "bluetooth",
+    "audio",
+    "modem",
+    "camera",
+    "suspend"
+  ],
+  "install": "emmc"
+}
